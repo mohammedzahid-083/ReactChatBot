@@ -1,0 +1,7 @@
+.env
+sessions/
+generated_images/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
